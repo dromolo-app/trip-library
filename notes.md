@@ -1,6 +1,13 @@
-- Bookings from an email: share the message (Android) or paste it, check it, and the train, bus or stay goes into the trip
-- Places to stay can be read from a confirmation too, with dates, address, code and payment reminders
-- The assistant finds real places nearby (toilets, pharmacies, food, water and more) and shows them on a small map
-- Ready trips are complete in English and Greek; fixed texts also in Spanish, German and Italian
-- Days and journeys look the same in every list; days can be searched by town
-- Fixes: the pass check reads tickets the same way in every language, long titles stay whole with large letters
+- On the train: Today starts with the train you are in, when it arrives and how long is left, also after midnight
+- Clearer words and order on every screen; days that have passed fold away, today comes first
+- Bookings from an email: more ways of writing dates, codes and flights are read; a balance still to pay is not called paid
+- A deleted trip stays 30 days in «My trips», with its expenses, lists, diary and documents
+- The assistant answers simple questions without AI and without internet: what is on a day, emergency number, the time in a city, a new expense
+- The assistant puts an expense on the day and in the category you say, asks when it is not sure, and answers in the language you write in
+- Emergency numbers of a city come from the app itself, never from an AI
+- Today: the lines under «More about the day» no longer jump when they open; the amount stands at the right
+- Safer handling of imported text
+- Camera: a double tap keeps one photo; when the phone gives no picture, the app tries once more and then says so
+- iPhone and iPad, installed web app: the layout now asks for the whole height of the screen, also under the tabs
+- Web app: the first opening is about four times faster on a slow connection and never shows an empty page
+- Fixes: «arrival about» is read right everywhere (minutes for a change, the alarm for getting off), saved places are not lost when the map service is busy, 3+4 in expenses is added up, a wrong backup password keeps its window open, files that cannot be read say why, the passport opens faster
