@@ -1,12 +1,6 @@
-**iPhone:** open https://dromolo-app.github.io/ in Safari. **Android:** download `TripPlanner-Dromolo.apk` below.
-
-Trip Companion is now called **Dromolo**.
-
-- Trips, expenses and documents come along from Trip Companion: open it, install its last version and follow its window. Do not delete it first
-- A simpler start: two big buttons, fewer questions, the next step on Today
-- The route shows on the map at once, on slow internet too
-- One list open at a time, nothing cut with large letters
-- A page opened inside another app shows how to get to the browser
-- Security and stability improvements
-
-`TripCompanion.apk` is the last version of the old app (0.5.10.4), only for those who still have it.
+- Bookings from an email: share the message (Android) or paste it, check it, and the train, bus or stay goes into the trip
+- Places to stay can be read from a confirmation too, with dates, address, code and payment reminders
+- The assistant finds real places nearby (toilets, pharmacies, food, water and more) and shows them on a small map
+- Ready trips are complete in English and Greek; fixed texts also in Spanish, German and Italian
+- Days and journeys look the same in every list; days can be searched by town
+- Fixes: the pass check reads tickets the same way in every language, long titles stay whole with large letters
