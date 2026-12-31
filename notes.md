@@ -1,13 +1,12 @@
-- On the train: Today starts with the train you are in, when it arrives and how long is left, also after midnight
-- Clearer words and order on every screen; days that have passed fold away, today comes first
-- Bookings from an email: more ways of writing dates, codes and flights are read; a balance still to pay is not called paid
-- A deleted trip stays 30 days in «My trips», with its expenses, lists, diary and documents
-- The assistant answers simple questions without AI and without internet: what is on a day, emergency number, the time in a city, a new expense
-- The assistant puts an expense on the day and in the category you say, asks when it is not sure, and answers in the language you write in
-- Emergency numbers of a city come from the app itself, never from an AI
-- Today: the lines under «More about the day» no longer jump when they open; the amount stands at the right
-- Safer handling of imported text
-- Camera: a double tap keeps one photo; when the phone gives no picture, the app tries once more and then says so
-- iPhone and iPad, installed web app: the layout now asks for the whole height of the screen, also under the tabs
-- Web app: the first opening is about four times faster on a slow connection and never shows an empty page
-- Fixes: «arrival about» is read right everywhere (minutes for a change, the alarm for getting off), saved places are not lost when the map service is busy, 3+4 in expenses is added up, a wrong backup password keeps its window open, files that cannot be read say why, the passport opens faster
+- Every place opens in Google Maps with one tap: near you, opening hours, places on the map, stops of the day
+- After you looked there: right hours, other hours, closed for good. It stays on the phone with its date, and can be undone
+- Your own hours, day by day, with a break at midday; also after midnight
+- A place that has closed for good is no longer suggested; in the plan the app says so and proposes another one near it
+- How old the information of the map is: when the hours were checked, or when the map last changed
+- Few places near you: the app looks further away and says how far; in big cities the nearest ones are no longer missed
+- Android: a new version is noticed within three hours while the app is used, and there is a button to look for it now
+- Android: the app opens about twice as fast on a slow phone
+- Own hours: they begin with those of the season of your trip, and days that differ are kept
+- The language is a button with its flag on the first screen
+- Saved places stay on the screen when the map service is busy
+- Web app on iPhone: after “Update now” the new version is there at once, not at the next opening
