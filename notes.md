@@ -1,12 +1,16 @@
-- Every place opens in Google Maps with one tap: near you, opening hours, places on the map, stops of the day
-- After you looked there: right hours, other hours, closed for good. It stays on the phone with its date, and can be undone
-- Your own hours, day by day, with a break at midday; also after midnight
-- A place that has closed for good is no longer suggested; in the plan the app says so and proposes another one near it
-- How old the information of the map is: when the hours were checked, or when the map last changed
-- Few places near you: the app looks further away and says how far; in big cities the nearest ones are no longer missed
-- Android: a new version is noticed within three hours while the app is used, and there is a button to look for it now
-- Android: the app opens about twice as fast on a slow phone
-- Own hours: they begin with those of the season of your trip, and days that differ are kept
-- The language is a button with its flag on the first screen
-- Saved places stay on the screen when the map service is busy
-- Web app on iPhone: after “Update now” the new version is there at once, not at the next opening
+- Today shows things in the order you need them: before the trip what is still to be done, during it your train and the programme, after it the memories and the numbers
+- The assistant answers more from your trip without AI: when you arrive, the address of your stay, days left, pass days left
+- “Near me” in the assistant always means your phone, before, during and after the trip: it asks for the position when it needs it, says what went wrong, and never uses the stay without telling you
+- “Where am I” is answered by the app; answers from a stop or a stay begin with where they were measured from
+- Find something near me: the first line says around what it looks, with a button “Around me”
+- Pass check: messages about a train without a known name begin with “This train”
+- When the AI does not answer a change, you choose the stop yourself
+- The map opens on today during the trip
+- Expenses start with the category you used last
+- Ready trips: a small drawing of each route, and sights described in Spanish, German and Italian
+- Faster expenses and map in long trips
+- A refused position or microphone: the app says what to do and no longer keeps looking
+- Web app: “Update now” no longer waits 20 seconds without a word when it is tapped at the moment the new version takes over
+- Without a signal, photos and sights stop asking after a few tries
+- Android: unfolding a phone no longer restarts the app and a half-written form stays
+- Screen readers hear which screen opened, red text is easier to read in the dark
