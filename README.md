@@ -15,7 +15,7 @@ days, times, trains, stays, budget, lists.
 - **Android:** open Trip Companion, install its last version when it asks, then tap **Download Dromolo**. In Dromolo tap **Bring my trips**.
 - **iPhone:** open Trip Companion from its icon and follow its steps: a backup with a password, then the new page.
 
-`TripCompanion.apk` in the releases is that last version, only for those who still have the old app.
+The last version of Trip Companion, only for those who still have the old app, is [here](https://github.com/tripcompanion-app/trip-library/releases/latest).
 
 ## The trips
 
