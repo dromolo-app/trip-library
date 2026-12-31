@@ -1,16 +1,10 @@
-- Today shows things in the order you need them: before the trip what is still to be done, during it your train and the programme, after it the memories and the numbers
-- The assistant answers more from your trip without AI: when you arrive, the address of your stay, days left, pass days left
-- “Near me” in the assistant always means your phone, before, during and after the trip: it asks for the position when it needs it, says what went wrong, and never uses the stay without telling you
-- “Where am I” is answered by the app; answers from a stop or a stay begin with where they were measured from
-- Find something near me: the first line says around what it looks, with a button “Around me”
-- Pass check: messages about a train without a known name begin with “This train”
-- When the AI does not answer a change, you choose the stop yourself
-- The map opens on today during the trip
-- Expenses start with the category you used last
-- Ready trips: a small drawing of each route, and sights described in Spanish, German and Italian
-- Faster expenses and map in long trips
-- A refused position or microphone: the app says what to do and no longer keeps looking
-- Web app: “Update now” no longer waits 20 seconds without a word when it is tapped at the moment the new version takes over
-- Without a signal, photos and sights stop asking after a few tries
-- Android: unfolding a phone no longer restarts the app and a half-written form stays
-- Screen readers hear which screen opened, red text is easier to read in the dark
+- Between two places the app offers only the means that are possible: no train to an island, no plane where there is no airport; bridges, tunnels and train ferries are known
+- When there is no direct way it says so and proposes a town in between
+- What you chose yourself never changes on its own: if it stops being possible, the app tells you and asks
+- The plan check points out a journey that cannot be made that way
+- A town or station that is not found is said right under its box, with suggestions and “Keep it as it is”
+- Scrolling never stops for a moment while the app refreshes itself: it waits until the page is still and draws only what changed
+- Messages no longer cover buttons, and leave with the screen they belong to
+- The microphone says when it heard nothing
+- Trains in Greece: a button opens the official live page on the day of the trip
+- The time of the next train is red only when it is close, on both screens
