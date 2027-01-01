@@ -1,10 +1,6 @@
-- Between two places the app offers only the means that are possible: no train to an island, no plane where there is no airport; bridges, tunnels and train ferries are known
-- When there is no direct way it says so and proposes a town in between
-- What you chose yourself never changes on its own: if it stops being possible, the app tells you and asks
-- The plan check points out a journey that cannot be made that way
-- A town or station that is not found is said right under its box, with suggestions and “Keep it as it is”
-- Scrolling never stops for a moment while the app refreshes itself: it waits until the page is still and draws only what changed
-- Messages no longer cover buttons, and leave with the screen they belong to
-- The microphone says when it heard nothing
-- Trains in Greece: a button opens the official live page on the day of the trip
-- The time of the next train is red only when it is close, on both screens
+- A new look: softer buttons, one set of icons, and the five tabs in a bar that floats, with the assistant in a circle next to it
+- The bar slides away while you read down and comes back as soon as you scroll up
+- The map fills the whole screen, with a numbered pin for every journey
+- A fourth letter size, “Huge”, on every screen
+- Before the trip, one line “Preparation” on Today opens to show what is still missing
+- The top of Today no longer blinks when the app refreshes itself
